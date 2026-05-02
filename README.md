@@ -1,78 +1,100 @@
-# 👋 Hi, I'm Sanjeevi Kumar
+<!-- 🔥 Animated Header -->
+<h1 align="center">Hi 👋, I'm Sanjeevi Kumar</h1>
+<h3 align="center">🚀 AI & Data Science Student | Full Stack Developer | Builder</h3>
 
-🎓 3rd Year AI & Data Science Student  
-💻 Full Stack Developer | AI Enthusiast  
-🚀 Passionate about building real-world projects using AI & Web Technologies  
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=AI+Developer;Full+Stack+Engineer;Building+Real+World+Projects;Always+Learning+🚀" />
+</p>
 
 ---
 
 ## 🧠 About Me
-- 🔭 Currently working on: **AI Virtual Assistant (Desktop Edition)**
-- 🤖 Built: **Patient Chatbot with triage & appointment system**
-- 🌱 Learning: Machine Learning, Deep Learning, System Design
-- 💡 Interested in: AI, Full Stack Development, Automation
-- 👨‍💻 I love building solutions that solve real-world problems
+- 🎓 3rd Year **AI & Data Science Student**
+- 🔭 Working on: **AI Virtual Assistant (Voice + Gesture)**
+- 🤖 Built: **Patient Chatbot with Triage System**
+- 💡 Passion: AI + Real-world problem solving
+- ⚡ Goal: Become a top AI Engineer
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
-- Python 🐍
-- Java ☕
-- JavaScript ⚡
-- C
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🌐 Frontend
-- React.js
-- Next.js
-- HTML, CSS, Tailwind
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
 
 ### 🔧 Backend
-- Node.js
-- Express.js
-
-### 🗄️ Database
-- MongoDB
-- SQLite
--supabase
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge)
 
 ### 🤖 AI / ML
-- TensorFlow
-- Scikit-learn
-- Pandas, NumPy
-- OpenCV, MediaPipe
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
 ### 🩺 Patient Chatbot
-- AI chatbot for hospital queries & triage
-- Features: FAQ system, emergency detection, appointment booking  
-- Tech: React + Node.js  
+- AI chatbot for hospital queries + triage
+- Emergency detection & appointment system
+- **Tech:** React, Node.js  
+
+---
 
 ### 🤖 AI Virtual Assistant
-- Voice + gesture-based desktop assistant  
-- Uses: Speech Recognition + Computer Vision + LSTM  
-- Tech: Python, TensorFlow, MediaPipe  
+- Voice + Gesture-based assistant  
+- Uses Speech Recognition + Computer Vision  
+- **Tech:** Python, TensorFlow, MediaPipe  
 
-### 🌐 Full Stack Website for Client
-- Built a production-ready web app using React  
-- Includes authentication, UI/UX design, deployment  
+---
+
+### 🌐 Full Stack Client Website
+- Built real-world production project  
+- Includes authentication & UI/UX  
+- Deployed successfully  
 
 ---
 
 ## 📊 GitHub Stats
-![Sanjeevi's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sanjeevi7373&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanjeevi7373&theme=tokyonight" />
+</p>
+
+---
+
+## 🏆 Achievements
+- 🧠 Built multiple AI-based real-world projects  
+- 💼 Delivered Full Stack project for a client  
+- 🚀 Active learner in AI & Web technologies  
 
 ---
 
 ## 📫 Connect With Me
-- 📧 Email: sanjeevikumar7373@gmail.com
-- 📱 Phone: +91 7373869283
+
+<p align="center">
+  <a href="mailto:sanjeevikumar7373@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## ⚡ Fun Fact
-"I use AI not just to learn, but to build real-world solutions faster 🚀"
+## 👀 Profile Views
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sanjeevi7373&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+## ⚡ Quote
+> "I don’t just learn tech — I build with it 💡"
