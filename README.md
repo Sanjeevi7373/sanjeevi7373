@@ -56,10 +56,19 @@
 
 ---
 
-### 🌐 Full Stack Client Website
+### 🌐 Full Stack Client Website - ElevateU
 - Built real-world production project  
 - Includes authentication & UI/UX  
-- Deployed successfully  
+- Deployed successfully
+# ElevateU
+
+Live Demo: https://elevate-u-99qtlwj9p-sanjeevi7373s-projects.vercel.app/
+
+## Technologies Used
+- React
+- Vite
+- Tailwind CSS
+- Vercel
 
 ---
 
